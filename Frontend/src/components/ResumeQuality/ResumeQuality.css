@@ -1,0 +1,79 @@
+.resume-quality-card {
+  background: linear-gradient(135deg, #fff 0%, #fffbf0 100%);
+}
+
+.quality-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.quality-metric {
+  width: 100%;
+}
+
+.metric-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.metric-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+}
+
+.metric-score {
+  font-size: 18px;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.metric-bar {
+  height: 12px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.metric-bar-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 1s ease;
+}
+
+.suggestions-section {
+  padding: 1.5rem;
+  background: white;
+  border-radius: 12px;
+  border: 2px solid #ffc107;
+}
+
+.suggestions-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.suggestions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.suggestion-item {
+  padding: 0.75rem;
+  background: #fffbf0;
+  border-left: 4px solid #ffc107;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
